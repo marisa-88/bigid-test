@@ -1,0 +1,7 @@
+customer_id,first_name,last_name,email,phone_number,ssn,credit_card,medical_record,ip_address,country,notes
+1001,John,Doe,jdoe88@example.com,555-019-2837,666-44-8392,4000000000000011,MRN-83920,192.168.1.50,US,Standard customer account.
+1002,Marie,Dubois,mdubois@paris.fr.eu,+33-1-23-45-67-89,,,MRN-11234,81.194.33.11,FR,Patient diagnosis: Type 2 Diabetes. Requests GDPR data deletion.
+1003,Admin,System,admin@internal.corp,555-000-0000,,,,,10.0.0.1,US,Temporary DB password is: AdminP@ssw0rd! AWS_ACCESS_KEY_ID=AKIAIOSFODNN7EXAMPLE
+1004,Chen,Wei,cwei_tech@test.cn,,,555-11-9922,5412750000000012,,203.99.11.22,CN,Upgraded to premium tier on 2026-07-10.
+1005,Anonymous,User,ghost@protonmail.com,,,,,,,RU,User opted out of all tracking.
+1006,Sarah,Connor,sconnor@sky.net,555-888-1234,999-88-7777,,MRN-99482,104.22.55.1,US,Blood type O-Negative. Insurance ID: BCBS-482910.
